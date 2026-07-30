@@ -47,7 +47,13 @@ int main() {
 
         cout << endl
              << endl;
+#ifdef _WIN32
         system("pause");
+#else
+        cout << "Pressione ENTER para continuar...";
+        cin.ignore();
+        cin.get();
+#endif
         system("clear || cls");
     } while (true);
 
